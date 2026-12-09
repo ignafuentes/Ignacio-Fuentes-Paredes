@@ -19,10 +19,8 @@ Portfolio estático en inglés, con selector EN / ES en la barra superior. Siemp
 ## Archivos
 
 - `index.html` — contenido en inglés
-- `i18n.js` — traducciones al español (misma clave que el atributo `data-i18n` de cada texto)
 - `styles.css` — estilos (modo claro y oscuro automáticos). Paleta: cobalto `#2e46f5`, lima `#c8f560` y rosa `#ffc9dc` sobre azul noche `#0b1030`
-- `story.js` — historia animada con scroll (canvas de partículas), barra de progreso de lectura y cabecera que se oscurece sobre secciones oscuras
-- `script.js` — interacciones, contenido bilingüe del onboarding y las automatizaciones, y **datos de contacto**
+- `script.js` — todo el JavaScript en un solo archivo: traducciones al español (arriba, objeto `I18N_ES`), historia animada con scroll, interacciones, contenido bilingüe del onboarding y las automatizaciones, y **datos de contacto**
 - `ignacio-fuentes.png` — retrato
 
 ## Añadir las cifras de resultados (KPIs)
@@ -37,7 +35,7 @@ Si una tarjeta no tiene cifras, muestra la tendencia ("Increase" / "Incremento")
 
 ## Editar textos
 
-Para cambiar un texto, edítalo en inglés en `index.html` y su versión en español en `i18n.js` con la misma clave. Los textos de Onboarding Locker y de las automatizaciones están en `script.js`, con `en` y `es` juntos.
+Para cambiar un texto, edítalo en inglés en `index.html` y su versión en español en el objeto `I18N_ES` al principio de `script.js`, con la misma clave. Los textos de Onboarding Locker y de las automatizaciones están en `script.js`, con `en` y `es` juntos.
 
 ## Formulario de contacto
 
@@ -57,7 +55,8 @@ Si el envío falla, el formulario muestra tu email como alternativa para escribi
 
 ## GitHub y Vercel
 
-1. Sube los archivos de esta carpeta a la raíz del repositorio.
+1. Sube los archivos de esta carpeta a la raíz del repositorio, sustituyendo los anteriores. Son solo cuatro: `index.html`, `styles.css`, `script.js` e `ignacio-fuentes.png` (más este README). Si quedaron `i18n.js` o `story.js` de una versión anterior, puedes borrarlos.
+   Cada vez que cambies `styles.css` o `script.js`, sube el número `?v=` que aparece en `index.html` para que los navegadores no usen la copia antigua.
 2. En Vercel, proyecto estático con el preset Other, sin comando de compilación ni directorio de salida.
 
 ## Antes de publicar
