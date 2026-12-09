@@ -51,6 +51,29 @@
 
   // ── Automatizaciones: entrada → Claude → salida ─────────────
   const flujos = {
+    "t-seg": {
+      inTitle: "Base de clientes",
+      campos: [["Datos", "Posiciones de toda la base por producto"], ["Agrupación", "Grandes grupos: fondos, bróker, depósitos"], ["Detalle", "Productos específicos dentro de cada grupo"]],
+      paso: "Segmentación visual",
+      out: `<h4>Mapa de la base</h4>
+        <p class="h">Qué % de la base invierte en cada producto</p>
+        <div class="seg"><span>Fondos</span><i style="--v:78%"></i><span>Bróker</span><i style="--v:52%"></i><span>Depósitos</span><i style="--v:64%"></i></div>
+        <div class="persona"><b>Buyer persona por segmento</b><small>Quién invierte en cada grupo y cómo hablarle</small></div>
+        <span class="cta">Extraer emails para ML</span>`,
+      resultados: ["Campañas dirigidas a cada segmento", "Sube el open rate", "Sube el % de conversión"],
+      texto: "Muestra de forma visual toda la base de clientes, qué porcentaje invierte en cada producto y el buyer persona de cada grupo. Un apartado para ML extrae los emails de esos clientes para lanzar campañas con más impacto."
+    },
+    "t-report": {
+      inTitle: "Consultas y reglas",
+      campos: [["Entrada", "Queries que facilitamos"], ["Reglas", "Un conjunto amplio de reglas definidas"], ["Petición", "Lo que pide dirección en cada reporte"]],
+      paso: "Reporte automático",
+      out: `<h4>Reporte para dirección</h4>
+        <p class="h">Datos clave, en visual y listos para presentar</p>
+        <div class="kpis"><span><i></i>KPI</span><span><i></i>KPI</span><span><i></i>KPI</span></div>
+        <svg class="mini" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42 L30 36 L60 38 L90 26 L120 28 L150 16 L200 8"/></svg>`,
+      resultados: ["Reporte visual para la directiva", "Datos adaptados a cada petición", "Sin montarlo a mano"],
+      texto: "A partir de las queries que facilitamos genera un reporte visual para la directiva con todos los datos importantes, adaptado a lo que piden. Funciona con un conjunto amplio de reglas."
+    },
     "t-landing": {
       inTitle: "Briefing",
       campos: [["Objetivo", "Captar registros para un nuevo fondo"], ["Audiencia", "Ahorradores de 30 a 45 años"], ["Oferta", "Inversión desde importes bajos"]],
@@ -75,9 +98,11 @@
   const mostrar = id => {
     const f = flujos[id];
     panel.innerHTML =
+      (f.texto ? `<p class="flow-text">${f.texto}</p>` : "") +
       `<div class="panel"><h4>${f.inTitle}</h4>${f.campos.map(([a, b]) => `<div class="field"><span>${a}</span>${b}</div>`).join("")}</div>` +
       `<div class="engine"><b>Claude<br><small>${f.paso}</small></b></div>` +
-      `<div class="panel out">${f.out}</div>`;
+      `<div class="panel out">${f.out}</div>` +
+      (f.resultados ? `<div class="results"><b>Resultados</b>${f.resultados.map(r => `<span>${r}</span>`).join("")}</div>` : "");
     panel.setAttribute("aria-labelledby", id);
     tabs.forEach(t => { const on = t.id === id; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
   };
@@ -90,7 +115,7 @@
       next.focus(); mostrar(next.id);
     });
   });
-  mostrar("t-landing");
+  mostrar("t-seg");
 
   // ── Navegación: resalta la sección visible ─────────────────
   const navLinks = [...document.querySelectorAll(".bar nav a")];

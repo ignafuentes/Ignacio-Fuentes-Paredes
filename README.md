@@ -5,13 +5,13 @@ Portfolio estático en español. Cada sección representa visualmente su conteni
 | Sección | Visual |
 |---|---|
 | Inicio | Trayectoria como curva de crecimiento que termina en el retrato |
-| Social media | Funnel visibilidad → interés → captación |
+| Social media | Estrategia y promoción: funnel visibilidad → interés → captación |
 | Del producto a la campaña | Segmentación → email → landing |
 | Adquisición | Comparativa cualitativa Meta vs Google (retención y LTV) |
 | Onboarding Locker | Móvil con el recorrido, botón Antes / Después |
 | App España | Conexión España (Producto y Marketing) ↔ Portugal (IT) |
 | Casos | Mini-gráfico por caso: captación, perfiles de riesgo, Seller/Vendor, formatos display |
-| Automatizaciones con IA | Demo por pestañas: entrada → Claude → salida |
+| Automatizaciones con IA | Demo por pestañas (segmentación, reportes, landings, copies, fichas) con resultados |
 | Trayectoria | Cronología tipo Gantt 2023–2026 y herramientas agrupadas |
 
 ## Archivos

@@ -192,6 +192,20 @@ svg.viz .tick { stroke: var(--green); stroke-width: 5; fill: none; stroke-lineca
 .out .pages { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .out .pages span { padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); font-size: 13px; }
 .note { margin-top: 16px; }
+.flow-text { grid-column: 1 / -1; margin: 0 0 20px; font-size: 17px; color: #c4d6cb; max-width: 70ch; }
+.results { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; padding: 14px 16px; border-radius: 14px; border: 1px solid #22c47f; background: color-mix(in srgb, #22c47f 10%, transparent); }
+.results b { font-family: var(--display); margin-right: 6px; }
+.results span { padding: 5px 12px; border-radius: 999px; background: #22c47f; color: var(--green-ink); font-size: 14px; font-weight: 600; }
+.seg { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 8px 10px; align-items: center; margin: 6px 0 12px; font-size: 14px; }
+.seg i { height: 16px; width: var(--v); border-radius: 0 5px 5px 0; background: #22c47f; }
+.seg i:nth-of-type(2) { background: #8be0b6; } .seg i:nth-of-type(3) { background: #3d8f66; }
+.persona { padding: 10px 12px; border-radius: 10px; background: var(--mist); margin-bottom: 12px; font-size: 15px; }
+.persona small { display: block; color: var(--muted); font-size: 13px; }
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 4px 0 12px; }
+.kpis span { padding: 10px; border-radius: 10px; background: var(--mist); font-size: 13px; color: var(--muted); }
+.kpis i { display: block; height: 14px; width: 70%; border-radius: 4px; background: #22c47f; margin-bottom: 6px; }
+.mini { display: block; width: 100%; height: 56px; }
+.mini path { fill: none; stroke: #22c47f; stroke-width: 3; vector-effect: non-scaling-stroke; }
 
 /* Trayectoria */
 .gantt { margin-top: 40px; display: grid; gap: 10px; }
@@ -208,7 +222,8 @@ svg.viz .tick { stroke: var(--green); stroke-width: 5; fill: none; stroke-lineca
 .edu h3 { margin-bottom: 14px; }
 .stack-tools { margin: 0; display: grid; gap: 12px; }
 .stack-tools div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.stack-tools dt { width: 86px; font-weight: 600; font-size: 14px; color: var(--muted); }
+.stack-tools dt { width: 96px; font-weight: 600; font-size: 14px; color: var(--muted); }
+.stack-tools .tool-note { flex-basis: 100%; margin: 0; padding: 0 0 0 102px; background: none; border-radius: 0; font-weight: 400; font-size: 13px; color: var(--muted); }
 .stack-tools dd { margin: 0; padding: 5px 12px; border-radius: 999px; background: var(--mist); font-size: 14px; font-weight: 500; }
 
 .contact h2 { margin-bottom: 24px; }
