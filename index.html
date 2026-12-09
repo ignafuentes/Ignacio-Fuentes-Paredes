@@ -1,12 +1,13 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ignacio Fuentes | Growth y producto digital</title>
-<meta name="claude:search" content="Portfolio profesional de Ignacio Fuentes, Growth Marketing y producto digital. Cada sección muestra su caso como un gráfico: trayectoria como curva de crecimiento, funnel de social media, segmentación a campaña, comparativa de canales, onboarding antes y después, automatizaciones con IA y cronología.">
-<meta name="description" content="Portfolio de Ignacio Fuentes. Casos de Growth Marketing, producto digital bancario y automatización con IA.">
-<meta name="theme-color" content="#00a862">
+<title>Ignacio Fuentes | Growth and digital product</title>
+<meta name="claude:search" content="Professional portfolio of Ignacio Fuentes, Growth Marketing and digital product, in English with a switch to Spanish and a contact form for recruiters and companies. Each section shows its case as a graphic: career as a growth curve, social media funnel, segmentation to campaign, channel comparison, onboarding before and after, AI automations with results, a timeline, and a scroll-driven particle story where each dot is a customer moving from audience to growth.">
+<meta name="description" content="Portfolio of Ignacio Fuentes. Growth Marketing, digital banking product and AI automation case studies.">
+<meta name="theme-color" content="#2e46f5">
+<link rel="alternate" hreflang="en" href="./">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -14,32 +15,38 @@
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"><i></i></div>
 <header class="bar">
   <a class="name" href="#inicio">Ignacio Fuentes</a>
-  <nav class="scroll" aria-label="Navegación principal">
-    <a href="#growth">Growth</a><a href="#producto">Producto</a><a href="#casos">Casos</a><a href="#automatizaciones">IA</a><a href="#trayectoria">Trayectoria</a>
+  <nav class="scroll" data-i18n-aria="navLabel" aria-label="Main navigation">
+    <a href="#story" data-i18n="navMethod">How I work</a><a href="#growth">Growth</a><a href="#producto" data-i18n="navProduct">Product</a><a href="#casos" data-i18n="navCases">Cases</a><a href="#automatizaciones" data-i18n="navAI">AI</a><a href="#trayectoria" data-i18n="navCareer">Career</a>
   </nav>
+  <a class="bar-cta" href="#contacto" data-i18n="ctaContact">Contact me</a>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
+    <button type="button" data-lang="es" aria-pressed="false" title="Español">ES</button>
+  </div>
 </header>
 
 <main id="inicio">
 
-<!-- HERO: la trayectoria como curva de crecimiento -->
+<!-- HERO: career as a growth curve -->
 <section class="hero band" aria-labelledby="principal">
   <div class="hero-text">
-    <p class="kicker">Madrid · Growth Marketing y producto digital</p>
-    <h1 id="principal">Convierto productos en crecimiento medible</h1>
-    <p class="intro">Diseño estrategias de captación y de social media, segmento audiencias y llevo lanzamientos de producto a campaña, desde la landing y los banners en Figma hasta la promoción. Hoy, en Banco BiG, combino marketing con producto digital junto al equipo de IT en Portugal.</p>
+    <p class="kicker" data-i18n="heroKicker">Madrid · Growth Marketing and digital product</p>
+    <h1 id="principal" data-i18n="heroTitle">I turn products into measurable growth</h1>
+    <p class="intro" data-i18n="heroIntro">I design acquisition and social media strategies, segment audiences and take product launches all the way to campaign, from the landing page and banners in Figma to promotion. Today, at Banco BiG, I combine marketing with digital product alongside the IT team in Portugal.</p>
     <div class="actions">
-      <a class="button" href="#growth">Ver casos de growth</a>
-      <a class="link" href="#producto">Ver proyectos de producto</a>
+      <a class="button" href="#growth" data-i18n="heroCta1">See growth cases</a>
+      <a class="link" href="#producto" data-i18n="heroCta2">See product projects</a>
     </div>
   </div>
-  <figure class="curve" aria-label="Trayectoria profesional representada como una curva ascendente de 2023 a 2026">
+  <figure class="curve" data-i18n-aria="curveLabel" aria-label="Career shown as a rising curve from 2023 to 2026">
     <svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
       <defs>
         <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="var(--green)" stop-opacity=".28"/>
-          <stop offset="1" stop-color="var(--green)" stop-opacity="0"/>
+          <stop offset="0" stop-color="var(--accent)" stop-opacity=".28"/>
+          <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
         </linearGradient>
       </defs>
       <g class="grid"><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g>
@@ -47,52 +54,121 @@
       <path class="line" pathLength="1" d="M0,370 C120,360 160,330 230,320 S420,270 470,255 S640,215 700,190 S860,90 900,70"/>
     </svg>
     <ol class="points">
-      <li style="--x:23%;--y:80%"><b>Grupo Iskaypet</b><span>Social media y CRM · 2023</span></li>
-      <li style="--x:47%;--y:64%"><b>Nozama Solutions</b><span>Amazon Seller y Vendor · 2023–24</span></li>
+      <li style="--x:23%;--y:80%"><b>Grupo Iskaypet</b><span data-i18n="pt1">Social media and CRM · 2023</span></li>
+      <li style="--x:47%;--y:64%"><b>Nozama Solutions</b><span data-i18n="pt2">Amazon Seller and Vendor · 2023–24</span></li>
       <li style="--x:70%;--y:47.5%"><b>Havas Media Network</b><span>Global Ads Operations · 2024</span></li>
       <li class="now" style="--x:90%;--y:17.5%"><b>Banco BiG</b><span>Product Manager Marketing · 2025–26</span></li>
     </ol>
-    <img class="me" src="ignacio-fuentes.png" alt="Retrato de Ignacio Fuentes" width="402" height="504">
+    <img class="me" src="ignacio-fuentes.png" data-i18n-alt="portraitAlt" alt="Portrait of Ignacio Fuentes" width="402" height="504">
   </figure>
+</section>
+
+<!-- RESULTS AT A GLANCE -->
+<section class="kpi-band band" aria-labelledby="r-title">
+  <div class="wrap">
+    <div class="kpi-head">
+      <h2 id="r-title" data-i18n="rTitle">Results at a glance</h2>
+      <p data-i18n="rLead">What changed after each project. Each card links to the full case.</p>
+    </div>
+    <div class="kpi-row" id="kpis"></div>
+  </div>
+</section>
+
+<!-- HOW I WORK: scroll-driven story -->
+<section id="story" class="story" aria-labelledby="s-title">
+  <div class="story-intro band">
+    <div class="wrap">
+      <p class="kicker" data-i18n="sKicker">How I work</p>
+      <h2 id="s-title" data-i18n="sTitle">From audience to growth, one scroll at a time</h2>
+      <p class="lead" data-i18n="sLead">Each dot is a customer. Keep scrolling and watch a product turn into results, step by step.</p>
+    </div>
+  </div>
+  <div class="story-track">
+    <div class="story-pin">
+      <canvas aria-hidden="true"></canvas>
+      <div class="steps">
+        <article class="st on" data-s="0">
+          <span class="sn">1 / 6</span>
+          <h3 data-i18n="s1t">Visibility</h3>
+          <p data-i18n="s1p">It all starts with people who don't know you yet. I design social media strategies and their promotion so the brand gets seen.</p>
+          <small data-i18n="s1k">Social media strategy and promotion</small>
+        </article>
+        <article class="st" data-s="1">
+          <span class="sn">2 / 6</span>
+          <h3 data-i18n="s2t">Segmentation</h3>
+          <p data-i18n="s2p">I split the customer base by the products each person invests in (funds, brokerage, deposits) and build the buyer persona of each group.</p>
+          <small data-i18n="s2k">Segmentation automation</small>
+        </article>
+        <article class="st" data-s="2">
+          <span class="sn">3 / 6</span>
+          <h3 data-i18n="s3t">Campaign</h3>
+          <p data-i18n="s3p">Only the right segment gets the message: emails and campaign banners designed in Figma and written for that persona.</p>
+          <small data-i18n="s3k">Email marketing · Figma</small>
+        </article>
+        <article class="st" data-s="3">
+          <span class="sn">4 / 6</span>
+          <h3 data-i18n="s4t">Landing and conversion</h3>
+          <p data-i18n="s4p">The landing page turns interest into sign-ups. I design it, measure it and remove friction from the journey, as in Onboarding Locker.</p>
+          <small data-i18n="s4k">Landing pages · UX</small>
+        </article>
+        <article class="st" data-s="4">
+          <span class="sn">5 / 6</span>
+          <h3 data-i18n="s5t">Measurement</h3>
+          <p data-i18n="s5p">Every result lands in a visual report for leadership, generated automatically from the queries and rules we define.</p>
+          <small data-i18n="s5k">Reporting automation</small>
+        </article>
+        <article class="st" data-s="5">
+          <span class="sn">6 / 6</span>
+          <h3 data-i18n="s6t">Growth</h3>
+          <p data-i18n="s6p">What we learn feeds the next cycle. That's how a product turns into measurable growth, and what I can bring to your team.</p>
+          <small data-i18n="s6k">Growth loop</small>
+          <a class="button cta-lime" href="#contacto" data-i18n="s6cta">Let's talk about your team</a>
+        </article>
+      </div>
+      <nav class="rail" data-i18n-aria="railLabel" aria-label="Steps">
+        <button type="button" class="on" aria-current="step"><i></i><span data-i18n="s1t">Visibility</span></button><button type="button"><i></i><span data-i18n="s2t">Segmentation</span></button><button type="button"><i></i><span data-i18n="s3t">Campaign</span></button><button type="button"><i></i><span data-i18n="s4t">Landing and conversion</span></button><button type="button"><i></i><span data-i18n="s5t">Measurement</span></button><button type="button"><i></i><span data-i18n="s6t">Growth</span></button>
+      </nav>
+    </div>
+  </div>
 </section>
 
 <!-- GROWTH -->
 <section id="growth" class="funnel-band band" aria-labelledby="g-title">
   <div class="wrap two">
     <div>
-      <p class="kicker">Banco BiG · Estrategia de social media, promoción y presupuesto</p>
-      <h2 id="g-title">De la visibilidad a la captación</h2>
-      <p>Diseñé una estrategia para dar más visibilidad al banco y convertir las redes sociales en un canal de captación: descubrir la marca, despertar interés con contenidos relevantes y guiar hacia un siguiente paso.</p>
-      <p><strong>Promoción.</strong> Además de la estrategia de contenidos, definí cómo promocionarlos para que llegaran a más usuarios y alimentaran cada etapa del funnel.</p>
-      <p><strong>Presentación a dirección.</strong> Defendí la estrategia ante los directores para solicitar presupuesto, explicando el papel de social media en el funnel y cómo la inversión podía contribuir a atraer usuarios.</p>
+      <p class="kicker" data-i18n="gKicker">Banco BiG · Social media strategy, promotion and budget</p>
+      <h2 id="g-title" data-i18n="gTitle">From visibility to acquisition</h2>
+      <p data-i18n="gP1">I designed a strategy to give the bank more visibility and turn social media into an acquisition channel: discover the brand, spark interest with relevant content and guide people to a next step.</p>
+      <p data-i18n="gP2"><strong>Promotion.</strong> Beyond the content strategy, I defined how to promote it so it reached more users and fed every stage of the funnel.</p>
+      <p data-i18n="gP3"><strong>Pitch to leadership.</strong> I presented the strategy to the directors to request budget, explaining the role of social media in the funnel and how the investment could help attract users.</p>
     </div>
-    <figure class="funnel" aria-label="Funnel propuesto para social media en tres etapas">
-      <div class="stage" style="--w:100%"><b>Visibilidad</b><span>Dar a conocer la marca</span></div>
-      <div class="stage" style="--w:80%"><b>Interés</b><span>Contenidos que conectan</span></div>
-      <div class="stage" style="--w:60%"><b>Captación</b><span>Guiar hacia una acción</span></div>
-      <figcaption>Funnel propuesto · presentado a dirección para obtener presupuesto</figcaption>
+    <figure class="funnel" data-i18n-aria="funnelLabel" aria-label="Proposed three-stage social media funnel">
+      <div class="stage" style="--w:100%"><b data-i18n="f1">Visibility</b><span data-i18n="f1d">Make the brand known</span></div>
+      <div class="stage" style="--w:80%"><b data-i18n="f2">Interest</b><span data-i18n="f2d">Content that connects</span></div>
+      <div class="stage" style="--w:60%"><b data-i18n="f3">Acquisition</b><span data-i18n="f3d">Guide to an action</span></div>
+      <figcaption data-i18n="fCap">Proposed funnel · presented to leadership to secure budget</figcaption>
     </figure>
   </div>
 </section>
 
 <section class="band" aria-labelledby="pc-title">
   <div class="wrap">
-    <p class="kicker">Banco BiG · Marketing de producto</p>
-    <h2 id="pc-title">Del producto a la campaña</h2>
-    <p class="lead">Participé en el lanzamiento de productos de inversión en dos líneas de negocio. Cada lanzamiento tenía que explicar la propuesta y llegar solo a los clientes para los que era relevante.</p>
-    <ul class="chips" aria-label="Productos lanzados"><li>Bolsa+</li><li>BiG Global Trade</li><li>Fondos de inversión</li></ul>
-    <ol class="pipeline" aria-label="Recorrido de un lanzamiento">
+    <p class="kicker" data-i18n="pcKicker">Banco BiG · Product marketing</p>
+    <h2 id="pc-title" data-i18n="pcTitle">From product to campaign</h2>
+    <p class="lead" data-i18n="pcLead">I took part in launching investment products across two business lines. Each launch had to explain the offer and reach only the customers it was relevant for.</p>
+    <ul class="chips" data-i18n-aria="chipsLabel" aria-label="Products launched"><li>Bolsa+</li><li>BiG Global Trade</li><li data-i18n="chipFunds">Investment funds</li></ul>
+    <ol class="pipeline" data-i18n-aria="pipeLabel" aria-label="How a launch moves">
       <li>
         <div class="dots" aria-hidden="true"></div>
-        <b>Segmentación</b><span>Definí a qué clientes de la base dirigir cada oferta.</span>
+        <b data-i18n="pp1">Segmentation</b><span data-i18n="pp1d">I defined which customers in the base each offer should target.</span>
       </li>
       <li>
         <div class="mock mail" aria-hidden="true"><i class="banner"></i><i></i><i class="s"></i><i class="btn"></i></div>
-        <b>Email y banners</b><span>Preparé los emails y diseñé en Figma los banners de campaña para presentar la propuesta.</span>
+        <b data-i18n="pp2">Email and banners</b><span data-i18n="pp2d">I prepared the emails and designed the campaign banners in Figma to present the offer.</span>
       </li>
       <li>
         <div class="mock page" aria-hidden="true"><i class="hero-b"></i><i></i><i class="s"></i><span><i></i><i></i><i></i></span></div>
-        <b>Landing page</b><span>Diseñé en Figma y creé las landings que ampliaban la información para quien quería saber más.</span>
+        <b>Landing page</b><span data-i18n="pp3d">I designed the landing pages in Figma and built them to give more detail to anyone who wanted to learn more.</span>
       </li>
     </ol>
   </div>
@@ -101,72 +177,72 @@
 <section class="band mist" aria-labelledby="ch-title">
   <div class="wrap two">
     <div>
-      <p class="kicker">Banco BiG · Adquisición</p>
-      <h2 id="ch-title">Qué canal trae clientes de mayor valor</h2>
-      <p>Para valorar la captación en Meta Ads y Google Ads no bastaba con el coste por registro: había que mirar qué pasaba después. Comparé la retención y el valor de vida del cliente (LTV) por canal.</p>
-      <p><strong>Hallazgo.</strong> Meta mostró mayor retención y LTV en el periodo analizado, lo que dio una base para valorar cada canal más allá del coste inicial de adquisición.</p>
+      <p class="kicker" data-i18n="chKicker">Banco BiG · Acquisition</p>
+      <h2 id="ch-title" data-i18n="chTitle">Which channel brings higher-value customers</h2>
+      <p data-i18n="chP1">To assess acquisition on Meta Ads and Google Ads, cost per sign-up wasn't enough: we had to see what happened afterwards. I compared retention and customer lifetime value (LTV) by channel.</p>
+      <p data-i18n="chP2"><strong>Finding.</strong> Meta showed higher retention and LTV in the period analysed, giving a basis to judge each channel beyond the initial acquisition cost.</p>
     </div>
-    <figure class="compare" aria-label="Comparación cualitativa: Meta por encima de Google en retención y en LTV">
+    <figure class="compare" data-i18n-aria="cmpLabel" aria-label="Qualitative comparison: Meta ahead of Google on retention and LTV">
       <div class="metric">
-        <p>Retención</p>
+        <p data-i18n="cmpRet">Retention</p>
         <div class="row"><span>Meta Ads</span><i style="--v:86%" class="win"></i></div>
         <div class="row"><span>Google Ads</span><i style="--v:58%"></i></div>
       </div>
       <div class="metric">
-        <p>Valor de vida (LTV)</p>
+        <p data-i18n="cmpLtv">Lifetime value (LTV)</p>
         <div class="row"><span>Meta Ads</span><i style="--v:80%" class="win"></i></div>
         <div class="row"><span>Google Ads</span><i style="--v:54%"></i></div>
       </div>
-      <figcaption>Representación cualitativa: muestra qué canal quedó por delante, sin cifras internas.</figcaption>
+      <figcaption data-i18n="cmpCap">Qualitative view: shows which channel came out ahead, without internal figures.</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- PRODUCTO -->
+<!-- PRODUCT -->
 <section id="producto" class="band" aria-labelledby="p-title">
   <div class="wrap">
-    <p class="kicker">Banco BiG · Producto y Marketing en España, IT en Portugal</p>
-    <h2 id="p-title">Producto bancario entre España y Portugal</h2>
+    <p class="kicker" data-i18n="pKicker">Banco BiG · Product and Marketing in Spain, IT in Portugal</p>
+    <h2 id="p-title" data-i18n="pTitle">Banking product between Spain and Portugal</h2>
     <div class="two product">
       <div>
-        <p class="status"><span></span>Proyecto en curso</p>
+        <p class="status"><span></span><b data-i18n="pStatus">Ongoing project</b></p>
         <h3>Onboarding Locker</h3>
-        <p>Con el equipo de IT de Portugal y el de producto en España reviso las fricciones del alta digital y defino cambios en el recorrido. Compara el flujo antes y después:</p>
-        <div class="toggle" role="group" aria-label="Versión del recorrido">
-          <button type="button" data-v="antes" aria-pressed="false">Antes</button>
-          <button type="button" data-v="despues" aria-pressed="true">Después</button>
+        <p data-i18n="pOnb">With the IT team in Portugal and the product team in Spain, I review friction in digital sign-up and define changes to the journey. Compare the flow before and after:</p>
+        <div class="toggle" role="group" data-i18n-aria="toggleLabel" aria-label="Journey version">
+          <button type="button" data-v="antes" aria-pressed="false" data-i18n="before">Before</button>
+          <button type="button" data-v="despues" aria-pressed="true" data-i18n="after">After</button>
         </div>
-        <ul class="legend"><li><i class="add"></i>Paso añadido</li><li><i class="mod"></i>Paso mejorado</li><li><i class="del"></i>Pregunta eliminada</li></ul>
+        <ul class="legend"><li><i class="add"></i><span data-i18n="lgAdd">Step added</span></li><li><i class="mod"></i><span data-i18n="lgMod">Step improved</span></li><li><i class="del"></i><span data-i18n="lgDel">Question removed</span></li></ul>
       </div>
-      <figure class="phone" aria-label="Recorrido de alta digital">
+      <figure class="phone" data-i18n-aria="phoneLabel" aria-label="Digital sign-up journey">
         <div class="screen">
-          <p class="app-top">Alta digital</p>
+          <p class="app-top" data-i18n="appTop">Digital sign-up</p>
           <ol id="steps" aria-live="polite"></ol>
         </div>
-        <figcaption>Esquema simplificado del recorrido</figcaption>
+        <figcaption data-i18n="phoneCap">Simplified view of the journey</figcaption>
       </figure>
     </div>
 
     <div class="two product link-row">
-      <figure class="bridge" aria-label="Equipo de producto y marketing en España conectado con IT en Portugal para crear la app">
-        <div class="node"><b>España</b><span>Producto y Marketing</span></div>
+      <figure class="bridge" data-i18n-aria="bridgeLabel" aria-label="Product and marketing team in Spain connected with IT in Portugal to build the app">
+        <div class="node"><b data-i18n="spain">Spain</b><span data-i18n="spainTeam">Product and Marketing</span></div>
         <div class="wire" aria-hidden="true"><div class="app-ico"><i></i></div></div>
-        <div class="node"><b>Portugal</b><span>IT · desarrollo</span></div>
+        <div class="node"><b>Portugal</b><span data-i18n="ptTeam">IT · development</span></div>
       </figure>
       <div>
-        <p class="kicker">Proyecto internacional</p>
-        <h3>App de Banco BiG para España</h3>
-        <p>Participé desde Producto y Marketing en la creación de la aplicación bancaria para el mercado español, manteniendo comunicación directa con el equipo de IT de Portugal durante todo el desarrollo.</p>
+        <p class="kicker" data-i18n="appKicker">International project</p>
+        <h3 data-i18n="appTitle">Banco BiG app for Spain</h3>
+        <p data-i18n="appP">From Product and Marketing, I took part in building the banking app for the Spanish market, keeping direct communication with the IT team in Portugal throughout development.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CASOS -->
+<!-- CASES -->
 <section id="casos" class="band mist" aria-labelledby="c-title">
   <div class="wrap">
-    <p class="kicker">Experiencia profesional</p>
-    <h2 id="c-title">Campañas, ecommerce y operaciones</h2>
+    <p class="kicker" data-i18n="cKicker">Professional experience</p>
+    <h2 id="c-title" data-i18n="cTitle">Campaigns, ecommerce and operations</h2>
     <div class="cases">
       <article>
         <svg class="viz" viewBox="0 0 240 110" aria-hidden="true">
@@ -174,104 +250,145 @@
           <g class="pts"><circle cx="10" cy="15" r="5"/><circle cx="10" cy="40" r="5"/><circle cx="10" cy="70" r="5"/><circle cx="10" cy="95" r="5"/><circle cx="40" cy="28" r="5"/><circle cx="40" cy="85" r="5"/></g>
           <rect class="form" x="170" y="30" width="62" height="50" rx="8"/><path class="tick" d="M188 55 l8 8 l16 -16"/>
         </svg>
-        <p class="kicker">Banco BiG · Generación de demanda</p>
-        <h3>Captación para una semana de inversión</h3>
-        <p>Investor Week tenía que atraer a personas interesadas en invertir y convertir ese interés en registros. Participé desde marketing en la iniciativa de captación.</p>
+        <p class="kicker" data-i18n="c1k">Banco BiG · Demand generation</p>
+        <h3 data-i18n="c1t">Acquisition for an investment week</h3>
+        <p data-i18n="c1p">Investor Week had to attract people interested in investing and turn that interest into sign-ups. I took part from marketing in the acquisition initiative.</p>
       </article>
       <article>
         <div class="viz risk" aria-hidden="true">
-          <div style="--h:35%"><i></i><span>Conservador</span></div>
-          <div style="--h:62%"><i></i><span>Equilibrado</span></div>
-          <div style="--h:92%"><i></i><span>Agresivo</span></div>
+          <div style="--h:35%"><i></i><span data-i18n="r1">Conservative</span></div>
+          <div style="--h:62%"><i></i><span data-i18n="r2">Balanced</span></div>
+          <div style="--h:92%"><i></i><span data-i18n="r3">Aggressive</span></div>
         </div>
-        <p class="kicker">Banco BiG · Estrategia de producto</p>
-        <h3>Depósitos para distintos perfiles</h3>
-        <p>La oferta tenía que entenderse para clientes con preferencias de inversión distintas. Participé en el proyecto con propuestas diferenciadas para perfiles conservador, equilibrado y agresivo.</p>
+        <p class="kicker" data-i18n="c2k">Banco BiG · Product strategy</p>
+        <h3 data-i18n="c2t">Deposits for different profiles</h3>
+        <p data-i18n="c2p">The offer had to make sense for customers with different investment preferences. I worked on the project with tailored proposals for conservative, balanced and aggressive profiles.</p>
       </article>
       <article>
         <div class="viz models" aria-hidden="true">
-          <div><b>Seller</b><span>Marca</span><i></i><span class="az">Amazon</span><i></i><span>Cliente</span><em>La marca vende en Amazon</em></div>
-          <div><b>Vendor</b><span>Marca</span><i></i><span class="az">Amazon</span><i></i><span>Cliente</span><em>La marca vende a Amazon</em></div>
+          <div><b>Seller</b><span data-i18n="brand">Brand</span><i></i><span class="az">Amazon</span><i></i><span data-i18n="cust">Customer</span><em data-i18n="sellerD">The brand sells on Amazon</em></div>
+          <div><b>Vendor</b><span data-i18n="brand">Brand</span><i></i><span class="az">Amazon</span><i></i><span data-i18n="cust">Customer</span><em data-i18n="vendorD">The brand sells to Amazon</em></div>
         </div>
         <p class="kicker">Nozama Solutions · Ecommerce</p>
-        <h3>Cuentas en Amazon Marketplace</h3>
-        <p>Como Account Manager gestioné cuentas de los modelos Seller y Vendor, con objetivos comerciales distintos, y definí y ajusté la estrategia de cada cuenta según el cliente.</p>
+        <h3 data-i18n="c3t">Amazon Marketplace accounts</h3>
+        <p data-i18n="c3p">As Account Manager I handled Seller and Vendor accounts with different commercial goals, and defined and adjusted each account's strategy to the client.</p>
       </article>
       <article>
         <div class="viz ads" aria-hidden="true">
           <span class="a1">728×90</span><span class="a2">300×250</span><span class="a3">160×600</span><span class="a4">320×50</span>
         </div>
-        <p class="kicker">Havas Media Network · Publicidad digital</p>
-        <h3>Campañas display internacionales</h3>
-        <p>En Global Ads Operations fui punto de contacto de los planificadores: trasladaba la planificación de medios a la configuración técnica y creaba y gestionaba campañas display en Campaign Manager 360.</p>
+        <p class="kicker" data-i18n="c4k">Havas Media Network · Digital advertising</p>
+        <h3 data-i18n="c4t">International display campaigns</h3>
+        <p data-i18n="c4p">In Global Ads Operations I was the point of contact for media planners: I turned media plans into technical setup and built and managed display campaigns in Campaign Manager 360.</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- AUTOMATIZACIONES -->
+<!-- AUTOMATIONS -->
 <section id="automatizaciones" class="band dark" aria-labelledby="a-title">
   <div class="wrap">
-    <p class="kicker">Proyectos personales</p>
-    <h2 id="a-title">Automatizaciones con IA</h2>
-    <p class="lead">Uso Claude para convertir tareas repetitivas de datos, marketing y producto en flujos que parten de consultas, briefings o datos estructurados. Elige un flujo:</p>
-    <div class="tabs" role="tablist" aria-label="Automatizaciones">
-      <button role="tab" id="t-seg" aria-selected="true" aria-controls="flow">Segmentación de clientes</button>
-      <button role="tab" id="t-report" aria-selected="false" aria-controls="flow" tabindex="-1">Reportes para dirección</button>
+    <p class="kicker" data-i18n="aKicker">Personal projects</p>
+    <h2 id="a-title" data-i18n="aTitle">AI automations</h2>
+    <p class="lead" data-i18n="aLead">I use Claude to turn repetitive data, marketing and product tasks into flows that start from queries, briefs or structured data. Pick a flow:</p>
+    <div class="tabs" role="tablist" data-i18n-aria="aTitle" aria-label="AI automations">
+      <button role="tab" id="t-seg" aria-selected="true" aria-controls="flow" data-i18n="tSeg">Customer segmentation</button>
+      <button role="tab" id="t-report" aria-selected="false" aria-controls="flow" tabindex="-1" data-i18n="tReport">Leadership reports</button>
       <button role="tab" id="t-landing" aria-selected="false" aria-controls="flow" tabindex="-1">Landing pages</button>
-      <button role="tab" id="t-copy" aria-selected="false" aria-controls="flow" tabindex="-1">Copies</button>
-      <button role="tab" id="t-fichas" aria-selected="false" aria-controls="flow" tabindex="-1">Fichas inmobiliarias</button>
+      <button role="tab" id="t-copy" aria-selected="false" aria-controls="flow" tabindex="-1" data-i18n="tCopy">Copywriting</button>
+      <button role="tab" id="t-fichas" aria-selected="false" aria-controls="flow" tabindex="-1" data-i18n="tFichas">Property listings</button>
     </div>
     <div id="flow" class="flow" role="tabpanel" aria-labelledby="t-seg"></div>
-    <p class="note">Entradas, salidas y gráficos de ejemplo, sin datos reales de clientes.</p>
+    <p class="note" data-i18n="aNote">Sample inputs, outputs and charts, with no real customer data.</p>
   </div>
 </section>
 
-<!-- TRAYECTORIA -->
+<!-- CAREER -->
 <section id="trayectoria" class="band" aria-labelledby="t-title">
   <div class="wrap">
-    <p class="kicker">Trayectoria</p>
-    <h2 id="t-title">De operaciones publicitarias a producto</h2>
+    <p class="kicker" data-i18n="tKicker">Career</p>
+    <h2 id="t-title" data-i18n="tTitle">From ad operations to product</h2>
     <div class="gantt" role="list">
       <div class="years" aria-hidden="true"><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
-      <div class="job" role="listitem"><p><b>Banco BiG</b><span>Product Manager Marketing España</span></p><i style="--s:3;--e:5">2025–2026</i></div>
+      <div class="job" role="listitem"><p><b>Banco BiG</b><span data-i18n="j1">Product Manager Marketing Spain</span></p><i style="--s:3;--e:5">2025–2026</i></div>
       <div class="job" role="listitem"><p><b>Havas Media Network</b><span>Global Ads Operations · display</span></p><i style="--s:2;--e:3">2024</i></div>
       <div class="job" role="listitem"><p><b>Nozama Solutions</b><span>Account Manager · Amazon</span></p><i style="--s:1;--e:3">2023–2024</i></div>
-      <div class="job" role="listitem"><p><b>Grupo Iskaypet</b><span>Social Media y CRM Trainee</span></p><i style="--s:1;--e:2">2023</i></div>
+      <div class="job" role="listitem"><p><b>Grupo Iskaypet</b><span data-i18n="j4">Social Media and CRM Trainee</span></p><i style="--s:1;--e:2">2023</i></div>
     </div>
     <div class="two edu">
       <div>
-        <h3>Formación</h3>
-        <p>Doble grado en Marketing y Digital Business por ESIC. Formación en marketing digital e IA con London Business School.</p>
+        <h3 data-i18n="eduT">Education</h3>
+        <p data-i18n="eduP">Double degree in Marketing and Digital Business from ESIC. Training in digital marketing and AI with London Business School.</p>
       </div>
       <div>
-        <h3>Herramientas</h3>
+        <h3 data-i18n="toolsT">Tools</h3>
         <dl class="stack-tools">
-          <div><dt>Medición</dt><dd>GA4</dd><dd>Google Tag Manager</dd><dd>Looker Studio</dd></div>
-          <div><dt>Medios</dt><dd>Google Ads</dd><dd>Meta Ads</dd><dd>Campaign Manager 360</dd></div>
-          <div><dt>Diseño y UX</dt><dd>Figma</dd><dd class="tool-note">Mockups visuales de experiencia de usuario, landings y banners</dd></div>
-          <div><dt>Proyectos</dt><dd>Azure DevOps</dd><dd class="tool-note">Gestión de proyectos</dd></div>
+          <div><dt data-i18n="tg1">Measurement</dt><dd>GA4</dd><dd>Google Tag Manager</dd><dd>Looker Studio</dd></div>
+          <div><dt data-i18n="tg2">Media</dt><dd>Google Ads</dd><dd>Meta Ads</dd><dd>Campaign Manager 360</dd></div>
+          <div><dt data-i18n="tg3">Design and UX</dt><dd>Figma</dd><dd class="tool-note" data-i18n="tg3n">Visual mockups for user experience, landing pages and banners</dd></div>
+          <div><dt data-i18n="tg4">Projects</dt><dd>Azure DevOps</dd><dd class="tool-note" data-i18n="tg4n">Project management</dd></div>
           <div><dt>CRM</dt><dd>Salesforce Marketing Cloud</dd></div>
-          <div><dt>IA</dt><dd>Claude</dd></div>
+          <div><dt data-i18n="navAI">AI</dt><dd>Claude</dd><dd>ChatGPT</dd><dd>CapCut</dd></div>
         </dl>
       </div>
     </div>
   </div>
 </section>
 
-<section id="contacto" class="band funnel-band contact" aria-labelledby="k-title" hidden>
-  <div class="wrap">
-    <h2 id="k-title">¿Hablamos de crecimiento?</h2>
-    <div class="actions" id="contact-links"></div>
+<section id="contacto" class="band contact" aria-labelledby="k-title">
+  <div class="wrap two">
+    <div>
+      <h2 id="k-title" data-i18n="kTitle">Let's work together</h2>
+      <p data-i18n="kLead">Hiring for a growth or product role, following up on my application, or looking for help with a project? Write to me directly: the message goes straight to my inbox and I'll get back to you.</p>
+      <ul class="reasons-list" aria-hidden="true"><li data-i18n="kL1">Job opportunities</li><li data-i18n="kL2">Replies to my applications</li><li data-i18n="kL3">Projects and collaborations</li></ul>
+      <div class="actions" id="contact-links"></div>
+    </div>
+    <form id="cform" class="cform" novalidate>
+      <fieldset class="f">
+        <legend data-i18n="fReason">What is it about?</legend>
+        <div class="reasons">
+          <label><input type="radio" name="reason" value="job"><span data-i18n="rJob">Job opportunity</span></label>
+          <label><input type="radio" name="reason" value="application"><span data-i18n="rApp">My application</span></label>
+          <label><input type="radio" name="reason" value="project"><span data-i18n="rProj">Project or collaboration</span></label>
+          <label><input type="radio" name="reason" value="other"><span data-i18n="rOther">Other</span></label>
+        </div>
+      </fieldset>
+      <div class="f">
+        <label for="cf-company" data-i18n="fCompany">Company</label>
+        <input id="cf-company" name="company" autocomplete="organization" required>
+      </div>
+      <div class="f">
+        <label for="cf-subject" data-i18n="fSubject">Subject</label>
+        <input id="cf-subject" name="subject" required>
+      </div>
+      <div class="f">
+        <label for="cf-message" data-i18n="fMessage">Message</label>
+        <textarea id="cf-message" name="message" rows="5" required></textarea>
+      </div>
+      <fieldset class="f opt">
+        <legend data-i18n="fReach">How can I reach you? <span>Optional</span></legend>
+        <div class="pair">
+          <div class="f"><label for="cf-email" data-i18n="fEmail">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email"></div>
+          <div class="f"><label for="cf-phone" data-i18n="fPhone">Phone, if you'd like a call</label><input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+      </fieldset>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="button" type="submit" data-i18n="fSend">Send message</button>
+      <p class="fstatus" id="cf-status" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 
 </main>
 
+<a class="float-cta" href="#contacto" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span data-i18n="ctaFloat">Contact me</span></a>
+
 <footer class="band foot">
-  <a href="#inicio">Ignacio Fuentes</a><span>Growth Marketing y producto digital</span>
+  <a href="#inicio">Ignacio Fuentes</a><span data-i18n="footTag">Growth Marketing and digital product</span>
 </footer>
 
+<script src="i18n.js"></script>
 <script src="script.js"></script>
+<script src="story.js"></script>
 </body>
 </html>
