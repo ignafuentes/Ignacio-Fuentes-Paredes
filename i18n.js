@@ -85,7 +85,7 @@ window.I18N_ES = {
 
   aKicker: "Proyectos personales",
   aTitle: "Automatizaciones con IA",
-  aLead: "Uso Claude para convertir tareas repetitivas de datos, marketing y producto en flujos que parten de consultas, briefings o datos estructurados. Elige un flujo:",
+  aLead: "Automatizo tareas repetitivas de datos, marketing y producto con ayuda de la IA, creando flujos que parten de consultas, briefings o datos estructurados. Elige un flujo:",
   tSeg: "Segmentación de clientes",
   tReport: "Reportes para dirección",
   tCopy: "Copies",
@@ -100,7 +100,7 @@ window.I18N_ES = {
   eduP: "Doble grado en Marketing y Digital Business por ESIC. Formación en marketing digital e IA con London Business School.",
   toolsT: "Herramientas",
   tg1: "Medición", tg2: "Medios", tg3: "Diseño y UX",
-  tg3n: "Mockups visuales de experiencia de usuario, landings y banners",
+  tg3n: "Mockups visuales de experiencia de usuario, landings, banners y edición de vídeo",
   tg4: "Proyectos", tg4n: "Gestión de proyectos",
 
   navMethod: "Cómo trabajo",

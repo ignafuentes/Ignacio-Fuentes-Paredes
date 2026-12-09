@@ -1,6 +1,6 @@
 # Ignacio Fuentes · Portfolio de Growth y Producto
 
-Portfolio estático en inglés, con selector EN / ES en la barra superior (recuerda la elección del visitante; también `?lang=es` en la URL). Cada sección representa visualmente su contenido:
+Portfolio estático en inglés, con selector EN / ES en la barra superior. Siempre abre en inglés; para enlazar directamente en español añade `?lang=es` a la URL. Cada sección representa visualmente su contenido:
 
 | Sección | Visual |
 |---|---|
@@ -33,7 +33,7 @@ Abre `script.js` y busca `const KPIS`. En cada tarjeta puedes rellenar:
 - `delta`: si solo sabes la subida, texto libre (p. ej. `"+9 pts"`, `"x1,7"`, `"+25%"`, `"-90%"`).
 - `period`: el periodo, en inglés y español (p. ej. `{ en: "3 months", es: "3 meses" }`).
 
-Si una tarjeta no tiene cifras, muestra la tendencia ("Up" / "Sube") sin número. Las cifras de open rate y conversión también se muestran en los resultados de la automatización de segmentación.
+Si una tarjeta no tiene cifras, muestra la tendencia ("Increase" / "Incremento") sin número. Las cifras de open rate y conversión también se muestran en los resultados de la automatización de segmentación.
 
 ## Editar textos
 

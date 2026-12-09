@@ -163,7 +163,7 @@
   };
   botones.forEach(b => b.addEventListener("click", () => { version = b.dataset.v; pintar(); }));
 
-  // ── AI automations: input → Claude → output ───────────────
+  // ── AI automations: input → AI → output ───────────────
   const flujos = {
     "t-seg": {
       inTitle: { en: "Customer base", es: "Base de clientes" },
@@ -269,7 +269,7 @@
     panel.innerHTML =
       (f.texto ? `<p class="flow-text">${L(f.texto)}</p>` : "") +
       `<div class="panel"><h4>${L(f.inTitle)}</h4>${f.campos.map(([a, b]) => `<div class="field"><span>${L(a)}</span>${L(b)}</div>`).join("")}</div>` +
-      `<div class="engine"><b>Claude<br><small>${L(f.paso)}</small></b></div>` +
+      `<div class="engine"><b>${lang === "es" ? "IA" : "AI"}<br><small>${L(f.paso)}</small></b></div>` +
       `<div class="panel out">${L(f.out)}${f.outExtra || ""}</div>` +
       (res ? `<div class="results"><b>${lang === "es" ? "Resultados" : "Results"}</b>${res.map(r => `<span>${r}</span>`).join("")}</div>` : "");
     panel.setAttribute("aria-labelledby", id);
@@ -298,7 +298,7 @@
       const has = k.before != null && k.after != null;
       const val = kpiValue(k);
       const up = k.trend !== "down";
-      const trendTxt = k.trend === "win" ? "" : (up ? (lang === "es" ? "Sube" : "Up") : (lang === "es" ? "Baja" : "Down"));
+      const trendTxt = k.trend === "win" ? "" : (up ? (lang === "es" ? "Incremento" : "Increase") : (lang === "es" ? "Reducción" : "Reduction"));
       const big = val
         ? `<span class="kv">${esc(val)}</span>`
         : `<span class="kv q">${k.qual ? esc(L(k.qual)) : trendTxt}</span>`;
@@ -329,12 +329,11 @@
     renderContact();
     renderKpis();
     langBtns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
-    try { localStorage.setItem("lang", lang); } catch (e) {}
   };
   langBtns.forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
-  let saved = null;
-  try { saved = localStorage.getItem("lang"); } catch (e) {}
-  setLang(new URLSearchParams(location.search).get("lang") || saved || "en");
+  // English is always the default; Spanish only via the switch or ?lang=es
+  try { localStorage.removeItem("lang"); } catch (e) {}
+  setLang(new URLSearchParams(location.search).get("lang") === "es" ? "es" : "en");
 
   // ── Floating contact button: visible after the hero, hidden at the form ──
   const floatBtn = document.querySelector(".float-cta");
