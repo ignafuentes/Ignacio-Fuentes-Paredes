@@ -5,7 +5,7 @@ Portfolio estático en español. Cada sección representa visualmente su conteni
 | Sección | Visual |
 |---|---|
 | Inicio | Trayectoria como curva de crecimiento que termina en el retrato |
-| Social media | Estrategia y promoción: funnel visibilidad → interés → captación |
+| Social media | Funnel visibilidad → interés → captación |
 | Del producto a la campaña | Segmentación → email → landing |
 | Adquisición | Comparativa cualitativa Meta vs Google (retención y LTV) |
 | Onboarding Locker | Móvil con el recorrido, botón Antes / Después |
